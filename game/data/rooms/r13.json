@@ -1,0 +1,23 @@
+{
+  "id": "r13",
+  "name": "ARCHIVO OLVIDADO",
+  "theme": "violet",
+  "hint": "SALA OPCIONAL: PREMIO PARA QUIEN EXPLORA",
+  "map": [
+    "...^^..2",
+    "...^^...",
+    "........",
+    "^^^..^^^",
+    "........",
+    ".2...^^.",
+    ".3...^^."
+  ],
+  "exits": [
+    {"side": "W", "at": 2, "z": 0, "to": "r07"}
+  ],
+  "entities": [
+    {"type": "shard", "x": 7, "y": 0},
+    {"type": "battery", "x": 1, "y": 6},
+    {"type": "enemy", "x": 4, "y": 5, "ai": "chaser", "speed": 1.4}
+  ]
+}

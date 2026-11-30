@@ -1,0 +1,25 @@
+{
+  "id": "r10",
+  "name": "EL ABISMO",
+  "theme": "blue",
+  "hint": "LAS PLATAFORMAS TE LLEVAN. NO MIRES ABAJO",
+  "map": [
+    "_______...",
+    "_______...",
+    "_______...",
+    "__________",
+    "____..____",
+    "..._..____",
+    "..._______",
+    "...____..."
+  ],
+  "exits": [
+    {"side": "E", "at": 1, "z": 0, "to": "r09"},
+    {"side": "S", "at": 1, "z": 0, "to": "r11"}
+  ],
+  "entities": [
+    {"type": "platform", "x": 8, "y": 3, "path": [[8, 3], [8, 6]], "speed": 1.3, "wait": 0.8},
+    {"type": "platform", "x": 6, "y": 7, "path": [[6, 7], [3, 7]], "speed": 1.3, "wait": 0.8},
+    {"type": "shard", "x": 4, "y": 4}
+  ]
+}

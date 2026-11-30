@@ -1,0 +1,27 @@
+{
+  "id": "r06",
+  "name": "CRUCE DE CAMINOS",
+  "theme": "steel",
+  "hint": "DOS PLACAS... Y DOS DROIDES",
+  "map": [
+    "......444",
+    ".........",
+    "33.......",
+    "33.......",
+    "33.......",
+    ".........",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "exits": [
+    {"side": "N", "at": 7, "z": 2.0, "to": "r05"},
+    {"side": "W", "at": 3, "z": 1.5, "to": "r04"},
+    {"side": "E", "at": 4, "z": 0, "to": "r07"}
+  ],
+  "entities": [
+    {"type": "plate", "x": 3, "y": 6, "id": "p1"},
+    {"type": "plate", "x": 6, "y": 6, "id": "p2"},
+    {"type": "gate", "x": 8, "y": 4, "h": 1.5, "requires": ["p1", "p2"], "latch": true}
+  ]
+}

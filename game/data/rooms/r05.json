@@ -1,0 +1,22 @@
+{
+  "id": "r05",
+  "name": "CORREDOR DEL CENTINELA",
+  "theme": "red",
+  "hint": "UN ENEMIGO CONGELADO ES UN BUEN ESCALÓN",
+  "map": [
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    ".........",
+    "......444",
+    "......444"
+  ],
+  "exits": [
+    {"side": "W", "at": 3, "z": 0, "to": "r03"},
+    {"side": "S", "at": 7, "z": 2.0, "to": "r06"}
+  ],
+  "entities": [
+    {"type": "enemy", "x": 2, "y": 4, "ai": "patrol", "path": [[2, 4], [8, 4]], "speed": 1.6}
+  ]
+}

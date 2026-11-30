@@ -1,0 +1,26 @@
+{
+  "id": "r03",
+  "name": "SALA DEL INTERRUPTOR",
+  "theme": "violet",
+  "hint": "E: PALANCA   F: PULSO DE ORBIT",
+  "map": [
+    "...22...",
+    "...22...",
+    "........",
+    "........",
+    "........",
+    "........",
+    "......4."
+  ],
+  "exits": [
+    {"side": "W", "at": 3, "z": 0, "to": "r01"},
+    {"side": "E", "at": 3, "z": 0, "to": "r05"}
+  ],
+  "entities": [
+    {"type": "lever", "x": 4, "y": 1, "id": "l1"},
+    {"type": "gate", "x": 7, "y": 3, "h": 1.5, "requires": ["l1"]},
+    {"type": "receptor", "x": 6, "y": 0, "id": "r1"},
+    {"type": "gate", "x": 5, "y": 6, "h": 1.0, "requires": ["r1"], "mode": "close", "style": "block"},
+    {"type": "shard", "x": 6, "y": 6}
+  ]
+}

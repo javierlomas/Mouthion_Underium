@@ -1,0 +1,28 @@
+{
+  "id": "r02",
+  "name": "HANGAR DE TREAD",
+  "theme": "amber",
+  "hint": "E: COGER/DEJAR CAJA   TAB: CAMBIAR PERSONAJE",
+  "map": [
+    "........",
+    "........",
+    "........",
+    "333333.3",
+    "........",
+    "........",
+    "........",
+    "........"
+  ],
+  "exits": [
+    {"side": "E", "at": 6, "z": 0, "to": "r04"}
+  ],
+  "entities": [
+    {"type": "crate", "x": 5, "y": 1},
+    {"type": "plate", "x": 2, "y": 1, "id": "p1"},
+    {"type": "gate", "x": 6, "y": 3, "h": 1.5, "requires": ["p1"]},
+    {"type": "zapper", "x": 4, "y": 5, "period": 1.6, "on": 0.9},
+    {"type": "zapper", "x": 5, "y": 5, "period": 1.6, "on": 0.9},
+    {"type": "zapper", "x": 6, "y": 5, "period": 1.6, "on": 0.9},
+    {"type": "zapper", "x": 7, "y": 5, "period": 1.6, "on": 0.9}
+  ]
+}

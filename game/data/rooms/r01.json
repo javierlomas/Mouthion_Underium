@@ -1,0 +1,19 @@
+{
+  "id": "r01",
+  "name": "CELDA DE ORBIT",
+  "theme": "teal",
+  "hint": "CURSORES: MOVER   ESPACIO: SALTAR",
+  "map": [
+    "1...2._.",
+    "....2._.",
+    "....2._.",
+    "....2._.",
+    "....2._.",
+    "....2._.",
+    "1...2._."
+  ],
+  "exits": [
+    {"side": "E", "at": 3, "z": 0, "to": "r03"}
+  ],
+  "entities": []
+}

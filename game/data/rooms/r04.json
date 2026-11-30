@@ -1,0 +1,25 @@
+{
+  "id": "r04",
+  "name": "ALMACÉN DE PIEZAS",
+  "theme": "amber",
+  "hint": "TREAD PUEDE SUBIRSE A LAS CAJAS QUE DEJA",
+  "map": [
+    "........",
+    "........",
+    ".....333",
+    ".....333",
+    ".....333",
+    "........",
+    "........",
+    "........"
+  ],
+  "exits": [
+    {"side": "W", "at": 6, "z": 0, "to": "r02"},
+    {"side": "E", "at": 3, "z": 1.5, "to": "r06"}
+  ],
+  "entities": [
+    {"type": "crate", "x": 1, "y": 1},
+    {"type": "crate", "x": 2, "y": 4},
+    {"type": "shard", "x": 6, "y": 4}
+  ]
+}

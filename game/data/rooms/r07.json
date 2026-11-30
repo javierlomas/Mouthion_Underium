@@ -1,0 +1,27 @@
+{
+  "id": "r07",
+  "name": "TALLER DE FUSIÓN",
+  "theme": "green",
+  "hint": "C: COMBINAR. JUNTOS SALTÁIS ALTO Y CARGÁIS",
+  "map": [
+    "333.....",
+    "333.....",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........"
+  ],
+  "exits": [
+    {"side": "W", "at": 4, "z": 0, "to": "r06"},
+    {"side": "E", "at": 2, "z": 0, "to": "r13"},
+    {"side": "S", "at": 6, "z": 0, "to": "r08"}
+  ],
+  "entities": [
+    {"type": "crate", "x": 1, "y": 1},
+    {"type": "shard", "x": 2, "y": 0},
+    {"type": "plate", "x": 4, "y": 5, "id": "p1"},
+    {"type": "gate", "x": 6, "y": 7, "h": 1.5, "requires": ["p1"]}
+  ]
+}

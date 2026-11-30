@@ -1,0 +1,29 @@
+{
+  "id": "r09",
+  "name": "CONDUCTOS DE VENTILACIÓN",
+  "theme": "steel",
+  "hint": "POR LOS CONDUCTOS BAJOS SOLO CABE UNO",
+  "map": [
+    ".........",
+    ".........",
+    "55555.55.",
+    ".......5.",
+    "55.55555.",
+    ".........",
+    ".........",
+    "........."
+  ],
+  "blocks": [
+    {"x": 5, "y": 2, "z": 1.0, "h": 1.5, "style": "metal"}
+  ],
+  "exits": [
+    {"side": "E", "at": 6, "z": 0, "to": "r08"},
+    {"side": "W", "at": 1, "z": 0, "to": "r10"}
+  ],
+  "entities": [
+    {"type": "plate", "x": 5, "y": 6, "id": "p1"},
+    {"type": "gate", "x": 2, "y": 4, "h": 2.5, "requires": ["p1"]},
+    {"type": "lever", "x": 1, "y": 0, "id": "l1"},
+    {"type": "gate", "x": 8, "y": 4, "h": 2.5, "requires": ["l1"]}
+  ]
+}

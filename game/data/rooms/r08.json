@@ -1,0 +1,28 @@
+{
+  "id": "r08",
+  "name": "SALA DE CARGA",
+  "theme": "teal",
+  "hint": "CADA PLACA NECESITA SU PESO",
+  "map": [
+    "........",
+    ".2......",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    ".......4"
+  ],
+  "exits": [
+    {"side": "N", "at": 6, "z": 0, "to": "r07"},
+    {"side": "W", "at": 6, "z": 0, "to": "r09"}
+  ],
+  "entities": [
+    {"type": "crate", "x": 5, "y": 2},
+    {"type": "crate", "x": 1, "y": 1},
+    {"type": "plate", "x": 2, "y": 4, "id": "p1"},
+    {"type": "plate", "x": 5, "y": 5, "id": "p2"},
+    {"type": "gate", "x": 0, "y": 6, "h": 1.5, "requires": ["p1", "p2"]},
+    {"type": "shard", "x": 7, "y": 7}
+  ]
+}

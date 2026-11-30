@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mouthion-underium"
+version = "1.0.0"
+description = "Aventura isométrica retro original con dos personajes complementarios (pygame-ce)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pygame-ce>=2.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+mouthion = "game.app:main"
+
+[tool.setuptools.packages.find]
+include = ["game*"]
+
+[tool.setuptools.package-data]
+game = ["data/*.json", "data/rooms/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

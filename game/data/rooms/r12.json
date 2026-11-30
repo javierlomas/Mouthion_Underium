@@ -1,0 +1,27 @@
+{
+  "id": "r12",
+  "name": "NÚCLEO GEMELO",
+  "theme": "violet",
+  "hint": "LLEVAD LOS FRAGMENTOS AL NÚCLEO... UNIDOS",
+  "map": [
+    ".........",
+    ".2.....2.",
+    ".........",
+    "...222...",
+    "...222...",
+    "...222...",
+    ".........",
+    ".2.....2.",
+    "........."
+  ],
+  "exits": [
+    {"side": "W", "at": 8, "z": 0, "to": "r11"}
+  ],
+  "entities": [
+    {"type": "core", "x": 4, "y": 4},
+    {"type": "enemy", "x": 2, "y": 2, "ai": "patrol", "loop": true, "speed": 1.5,
+     "path": [[2, 2], [6, 2], [6, 6], [2, 6]]},
+    {"type": "enemy", "x": 6, "y": 6, "ai": "patrol", "loop": true, "speed": 1.5,
+     "path": [[6, 6], [2, 6], [2, 2], [6, 2]]}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "shards_required": 4,
+  "lives": 8,
+  "final_room": "r12",
+  "active": "orbit",
+  "start": {
+    "orbit": {"room": "r01", "x": 1.5, "y": 3.5, "facing": [1, 0]},
+    "tread": {"room": "r02", "x": 1.5, "y": 1.5, "facing": [1, 0]}
+  }
+}
